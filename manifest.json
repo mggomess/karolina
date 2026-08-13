@@ -1,0 +1,9 @@
+{
+  "name": "Karolina Bickel — Advocacia & Estruturação Internacional",
+  "short_name": "Karolina Bickel",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07090C",
+  "theme_color": "#07182F",
+  "icons": [{ "src": "/images/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
